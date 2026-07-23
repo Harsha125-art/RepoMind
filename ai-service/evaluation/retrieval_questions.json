@@ -1,0 +1,96 @@
+[
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where are movies fetched?",
+    "expected_file": "Movies.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where is the MovieCarousel component rendered?",
+    "expected_file": "MovieCarousel.jsx"
+  },
+  { 
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "How is the watchlist stored?",
+    "expected_file": "WatchList.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where is the Banner component implemented?",
+    "expected_file": "Banner.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where are routes configured?",
+    "expected_file": "App.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where is the OMDB API called?",
+    "expected_file": "Movies.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Which component displays the movie cards?",
+    "expected_file": "Movies.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where is localStorage used?",
+    "expected_file": "WatchList.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where is the navigation bar implemented?",
+    "expected_file": "Navbar.jsx"
+  },
+  {
+    "repo": "Movies-website-using-React-JS.git",
+    "question": "Where is the application entry point?",
+    "expected_file": "main.jsx"
+  },
+
+
+
+  {
+     "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where is resume parsing implemented?",
+    "expected_file": "resume.service.js"
+  },
+  {
+    "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where is interview question generation implemented?",
+    "expected_file": "ai.service.js"
+  },
+  {
+    "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where are uploaded resumes processed?",
+    "expected_file": "resume.controller.js"
+  },
+  {
+    "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where is the Groq LLM called?",
+    "expected_file": "ai.service.js"
+  },
+  {
+    "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where is the job recommendation logic implemented?",
+    "expected_file": "job.services.js"
+  },
+   {
+    "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where is resume upload handled?",
+    "expected_file": "resume.controller.js"
+  },
+  {
+    "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where is the job matching logic implemented?",
+    "expected_file": "job.controller.js"
+  },
+  {
+    "repo": "AI-Powered-Career-Assistant.git",
+    "question": "Where are interview question requests handled?",
+    "expected_file": "interview.controller.js"
+  }
+  
+]
